@@ -1,0 +1,17 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Build output
+*.jks
+*.keystore
+/local.properties
+/build/
+.gradle/

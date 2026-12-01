@@ -66,6 +66,8 @@
 ## 安装
 
 1. 下载 [`apk/cet4-memo-v1.0.apk`](apk/cet4-memo-v1.0.apk)（237 KB）
+
+> 也可以直接在 [Releases](https://github.com/zbzxqwq/cet4-memo\README.md/releases) 页面下载最新安装包。
 2. 手机上安装，允许"安装未知来源应用"
 3. 打开即用；首次进入建议在「设置」里把**每天学习数量**调成自己吃得消的数字
 
